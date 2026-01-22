@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+    <style>
+        body{
+            background-color: #dde4ec;
+            margin: 0px;
+        }
+        .Box{
+            width: 200px;
+            height: 200px;
+            color: #000000;
+            background-color: #08e7e7;
+            margin: 5px;
+            padding: 3px;
+            font-family: "Adobe Arabic";
+            float: left;
+        }
+        #box2{
+            overflow: auto;
+            padding: 0px;
+        }
+        #box3{
+            background-color: blue;
+        }
+    </style>
+
+    <script>
+
+      var name = "Yuki"
+
+    function init(){
+        document. getElementById("box1").innerHTML = "hello" + name;
+    }
+
+    </script>
+</head>
+
+<body onload="init()">
+
+<div class="Box" id="box1">
+    hello
+</div>
+
+<div class="Box" id="box2">
+    <img src="images/Jose-Antonio-Hernandez-Diez.-Active-Sacred-Heart-1991.-Acrylic-artificial-heart-electronics.-Variable-dimensions.-Courtesy-New-Museum-730x1000_副本.jpg"
+         height="1000" width="730"/>
+</div>
+
+<div class="Box" id="box3">
+    hello
+</div>
+
+</body>
+
+</html>
